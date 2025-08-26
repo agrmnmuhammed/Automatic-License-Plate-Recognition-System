@@ -1,39 +1,38 @@
-An Automatic License Plate Recognition (ALPR) system developed using YOLOv2 for plate detection and Optical Character Recognition (OCR) for character recognition. The project combines computer vision and image processing techniques to detect, segment, and recognize Turkish vehicle license plates.
+# Automatic License Plate Recognition (ALPR) System  
 
-# 🚗 Automatic License Plate Recognition (ALPR) System  
-
-## 📌 Description  
+## Description / Açıklama  
 
 **English:**  
-This project is a computer vision application for **Automatic License Plate Recognition (ALPR)**.  
-It integrates **YOLOv2 for plate detection**, various **image preprocessing techniques**, and **Optical Character Recognition (OCR)** for reading alphanumeric characters on license plates.  
-The system is designed for testing on Turkish license plate datasets.  
+This project is a computer vision application for Automatic License Plate Recognition (ALPR).  
+It uses YOLOv2 for license plate detection, several image preprocessing methods, and Optical Character Recognition (OCR) for reading alphanumeric characters on license plates.  
+The system is designed and tested on Turkish license plate datasets.  
 
 **Türkçe:**  
-Bu proje, **Otomatik Araç Plakası Tanıma (ALPR)** için geliştirilmiş bir bilgisayarla görme uygulamasıdır.  
-Plaka tespiti için **YOLOv2**, görüntü ön işleme teknikleri ve karakter tanıma için **OCR** kullanmaktadır.  
+Bu proje, Otomatik Araç Plakası Tanıma (ALPR) için geliştirilmiş bir bilgisayarla görme uygulamasıdır.  
+Plaka tespiti için YOLOv2, görüntü ön işleme teknikleri ve karakter tanıma için OCR kullanılmıştır.  
 Sistem, Türk plakaları üzerinde test edilmek üzere tasarlanmıştır.  
 
 ---
 
-## 🛠️ Features / Özellikler  
-- YOLOv2-based license plate detection (YOLOv2 ile plaka tespiti)  
+## Features / Özellikler  
+
+- License plate detection with YOLOv2  
 - Image preprocessing (contrast enhancement, noise reduction, resizing)  
-- OCR-based character recognition (OCR ile karakter tanıma)  
-- MATLAB implementation (MATLAB ile uygulama)  
-- Support for custom datasets (Özel veri setleriyle çalışabilir)  
+- Character recognition with OCR  
+- MATLAB implementation  
+- Support for custom datasets  
 
 ---
 
-## 📊 Dataset  
+## Dataset  
 
-We used the **Turkish License Plate Dataset** available on Kaggle:  
+For this project, the **Turkish License Plate Dataset** from Kaggle was used.  
 
-🔗 [Turkish License Plate Dataset - Kaggle](https://www.kaggle.com/datasets/smaildurcan/turkish-license-plate-dataset?resource=download-directory)  
+Link: [Turkish License Plate Dataset - Kaggle](https://www.kaggle.com/datasets/smaildurcan/turkish-license-plate-dataset?resource=download-directory)  
 
-This dataset contains labeled Turkish vehicle license plate images that were used for training and testing.  
+The dataset contains labeled Turkish license plate images that were used for both training and testing.  
 
 ---
 
-## 📂 Project Structure  
+## Project Structure  
 
